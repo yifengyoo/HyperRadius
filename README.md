@@ -6,9 +6,7 @@
 
 - 包名：`com.hyperradius`（资源包：`com.hyperradius.pack`）
 - 版本：`2.2` / `versionCode 620`
-- APK：`release/HyperRadius-2.2-com.hyperradius.apk`
-
-> 说明：模块包名已从 `com.doubao.hyperradius` 改为 `com.hyperradius`。由于 Android 会把它视为新的应用，升级前请先停用并卸载旧的 `com.doubao.hyperradius`，再安装本版本并在 LSPosed 中重新启用、勾选作用域（`com.android.systemui`、`miui.systemui.plugin`）。旧包内的配置不会自动迁移。
+- APK：`release/HyperRadius-2.2-com.hyperradius.apk
 
 ## 功能
 
