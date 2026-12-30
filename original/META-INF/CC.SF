@@ -1,0 +1,65 @@
+Signature-Version: 1.0
+Created-By: 1.0 (Android)
+SHA-256-Digest-Manifest: zPqeql+IGOxvzDdu7a0sNPzTZhj7UBI5LPKf/hiAfYM=
+X-Android-APK-Signed: 2, 3
+
+Name: AndroidManifest.xml
+SHA-256-Digest: DyD8Bfr+wRCsiIHYuCbZTfAy040071p3chwR2pK3ZGo=
+
+Name: META-INF/xposed/java_init.list
+SHA-256-Digest: vlEUZX0NXTD6AHiwx7Go5WeOfIzX2aacHfshMdVf6/I=
+
+Name: META-INF/xposed/module.prop
+SHA-256-Digest: DiMqzIjBvpTq/bPPTyxa/YoXnOGQdX+a1OQeQZhWrHg=
+
+Name: META-INF/xposed/scope.list
+SHA-256-Digest: 10PLKKPNpUxK1FiVClFgI8vbeH5WlivByXOXI2veTlw=
+
+Name: assets/hrbigpack.apk
+SHA-256-Digest: 8EIhlX7RmFlypTOYxBxl+traHuMQorMUioJoHVPJ9wg=
+
+Name: classes.dex
+SHA-256-Digest: vFMeoVimdTxBGXuizMdTQ2dhFdy7AFUKy/lEv9Z3GFY=
+
+Name: kotlin/annotation/annotation.kotlin_builtins
+SHA-256-Digest: bQ8ghTWMoMFxVR1ZfUxySUhEo2EIkWfttb5/5hOgiy4=
+
+Name: kotlin/collections/collections.kotlin_builtins
+SHA-256-Digest: KdiT3rQdrSBCcMQO/ZdRoi01uCRn7JHU1nGR7E+8QWM=
+
+Name: kotlin/concurrent/atomics/atomics.kotlin_builtins
+SHA-256-Digest: WIs8vorA+L0Uvh8MX4O46qj+IcVdoAWTRkOGQ7PIMnw=
+
+Name: kotlin/coroutines/coroutines.kotlin_builtins
+SHA-256-Digest: nPTP8Gxvf6S4p6d8sm9SkCsciBbGBPbYiuzBBo1a+50=
+
+Name: kotlin/internal/internal.kotlin_builtins
+SHA-256-Digest: 7hGZIyaIVYwJBDQPWXJXoIK2bWLdDGwhaKq4Vud8mhs=
+
+Name: kotlin/kotlin.kotlin_builtins
+SHA-256-Digest: kPdvpGCH7NrVHAzFs5Qk9azYqxT3KTqWwM9QqhaEadA=
+
+Name: kotlin/ranges/ranges.kotlin_builtins
+SHA-256-Digest: N0/4snlKQATA1mZbpAy9mCbH/NBX5kwQXB2wGlWX3/E=
+
+Name: kotlin/reflect/reflect.kotlin_builtins
+SHA-256-Digest: P4muotrTRNQI9baXc/ebtRvLxjmMUNSTp72fM4z2KN0=
+
+Name: res/mipmap-hdpi/ic_launcher.png
+SHA-256-Digest: VnxxFdhyJAf+sJiDtj4tt9qasoT2fsUz6zlgh63Vk18=
+
+Name: res/mipmap-mdpi/ic_launcher.png
+SHA-256-Digest: h2FhCro5rxgwdtWikJB8zZQaxavvKcAQM8k8e1ifvNA=
+
+Name: res/mipmap-xhdpi/ic_launcher.png
+SHA-256-Digest: rqT6R+gB4FuL24fySYU/GJDlcLu0BO4f4oYdUu6bftg=
+
+Name: res/mipmap-xxhdpi/ic_launcher.png
+SHA-256-Digest: aODCVQV9dU9OfJku6nLjVpBS3UlpZ8ZBFnM/aAUvDmY=
+
+Name: res/mipmap-xxxhdpi/ic_launcher.png
+SHA-256-Digest: rZ1pn8JwiLwneYh68l7k+uFjuwn4+tTXcsyf2JE1TGY=
+
+Name: resources.arsc
+SHA-256-Digest: NoKGyEx3Q6VmBzIFtQ1fzNrHFooQRFUI5rOHdf+kpsg=
+

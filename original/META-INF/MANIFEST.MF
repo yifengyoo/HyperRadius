@@ -1,0 +1,62 @@
+Manifest-Version: 1.0
+
+Name: AndroidManifest.xml
+SHA-256-Digest: giE9NmngtgYJKZZ8rVzWtUvXmXNk/KUUv2VDvSWMCfM=
+
+Name: META-INF/xposed/java_init.list
+SHA-256-Digest: oHyKIM+V0iAYv8WkJf4mo54aNmkQQHnF4SBzXAmptgY=
+
+Name: META-INF/xposed/module.prop
+SHA-256-Digest: bV+vuWENVotVc7swqdL8FYU5p8gaaiCqz9x8grXyj3U=
+
+Name: META-INF/xposed/scope.list
+SHA-256-Digest: rmM7Q4lmUheextDg/kWt9i6acWBpxobr/CIogSqzIpw=
+
+Name: assets/hrbigpack.apk
+SHA-256-Digest: z488AH1F+7b0WC30V4pmuW0QtCwH3qdngt3fDWnqGU8=
+
+Name: classes.dex
+SHA-256-Digest: AypyDOu8Qbg23bVsxn5UugZdCfsMQtUxELUCWmcPn0g=
+
+Name: kotlin/annotation/annotation.kotlin_builtins
+SHA-256-Digest: X3XUNS5DJmSyojXEcrmRz4g2XHP1/LXh+cwsvktBCr4=
+
+Name: kotlin/collections/collections.kotlin_builtins
+SHA-256-Digest: DmVOA6OOEZ3g9NEWM3Eb1X4eixqHbtp0qQEAoqbn2qQ=
+
+Name: kotlin/concurrent/atomics/atomics.kotlin_builtins
+SHA-256-Digest: lVA1UnOT0WWiLaTLnZkvQrSjC28HCRjz4rHyZ4+DzJ0=
+
+Name: kotlin/coroutines/coroutines.kotlin_builtins
+SHA-256-Digest: mKs6PBj8sjdSjdY/pImBXFg+HWwT3r0qJ6xtdMz4cXs=
+
+Name: kotlin/internal/internal.kotlin_builtins
+SHA-256-Digest: ZHEvlIQOaz+BI/Ui8y0IxG8IPYfDEqdJAffAAiTed14=
+
+Name: kotlin/kotlin.kotlin_builtins
+SHA-256-Digest: xCQCFbwg5xsBzGK0Pt69AnSbMknX2qjn8dwVFPBkwnQ=
+
+Name: kotlin/ranges/ranges.kotlin_builtins
+SHA-256-Digest: +dNbg2zLU4CAOqtebHbXCLFTb8bILycYXoz/WROCThw=
+
+Name: kotlin/reflect/reflect.kotlin_builtins
+SHA-256-Digest: I+y8fLs1TzG6N6G+F5PTu1PADJLNzzhndZ0J2Tih18M=
+
+Name: res/mipmap-hdpi/ic_launcher.png
+SHA-256-Digest: Qqf0FvUDUES00gVDZjnoifyAvETlWNyINyihZO6bZJI=
+
+Name: res/mipmap-mdpi/ic_launcher.png
+SHA-256-Digest: sSGPg6OL6OkVwg01m1MuuRWNl57sVJeYbp9142IiGJg=
+
+Name: res/mipmap-xhdpi/ic_launcher.png
+SHA-256-Digest: tX38b2n20hv0FRLlCbVy7LNL1Ja2JaVIhfsMYF75suQ=
+
+Name: res/mipmap-xxhdpi/ic_launcher.png
+SHA-256-Digest: M5K1RQU63nNSuS98LdkWe7MV8KjwepXB2LCTPJvgH08=
+
+Name: res/mipmap-xxxhdpi/ic_launcher.png
+SHA-256-Digest: PiVUuPFXqcQnKbGLhNpYaDpW9d2Hj7KyarhlXFnK8kA=
+
+Name: resources.arsc
+SHA-256-Digest: xCdkH+UyJYrZpYBCrmtUtxqqRZIg2bEaKQI5FLkPLoM=
+

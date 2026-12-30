@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?><manifest xmlns:android="http://schemas.android.com/apk/res/android" android:compileSdkVersion="37" android:compileSdkVersionCodename="17" package="com.hyperradius" platformBuildVersionCode="37" platformBuildVersionName="17">
+    <application android:extractNativeLibs="false" android:hasCode="true" android:icon="@mipmap/ic_launcher" android:label="@string/app_name" android:roundIcon="@mipmap/ic_launcher">
+        <provider android:authorities="com.hyperradius.radius" android:exported="true" android:grantUriPermissions="true" android:name="com.hyperradius.RadiusProvider"/>
+        <activity android:exported="false" android:label="模块日志" android:name="com.hyperradius.LogActivity"/>
+        <activity android:exported="true" android:label="@string/app_name" android:name="com.hyperradius.SettingsActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>

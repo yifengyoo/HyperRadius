@@ -1,0 +1,25 @@
+version: 2.9.3
+apkFileName: HyperRadius-2.1.2.apk
+isFrameworkApk: false
+usesFramework:
+  ids:
+  - 1
+  tag: null
+sdkInfo:
+  minSdkVersion: 33
+  targetSdkVersion: 35
+packageInfo:
+  forcedPackageId: 127
+  renameManifestPackage: null
+versionInfo:
+  versionCode: 620
+  versionName: 2.2
+resourcesAreCompressed: false
+sharedLibrary: false
+sparseResources: false
+doNotCompress:
+- classes.dex
+- resources.arsc
+- META-INF/xposed/module.prop
+- META-INF/xposed/scope.list
+- META-INF/xposed/java_init.list
