@@ -1,6 +1,6 @@
 # HyperRadius
 
-适用于小米 HyperOS SystemUI 的 LSPosed 模块，基于原 HyperRadius 2.1.2-opt15（vc504）基线继续维护。
+适用于小米 HyperOS SystemUI 的 LSPosed 模块。
 
 ## 当前版本
 
