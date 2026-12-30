@@ -28,8 +28,6 @@
 | --- | --- |
 | ![iOS 亮度面板](screenshots/04-ios-brightness.jpg) | ![5G 网络开关](screenshots/05-5g-network.jpg) |
 
-> 5G 页面截图中的手机号已做打码处理。
-
 ## 工程结构
 
 - `smali/`：模块 Java/Kotlin 代码的 smali
