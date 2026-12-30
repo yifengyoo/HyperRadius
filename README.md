@@ -6,7 +6,7 @@
 
 - 包名：`com.hyperradius`（资源包：`com.hyperradius.pack`）
 - 版本：`2.2` / `versionCode 620`
-- APK：`release/HyperRadius-2.2-com.hyperradius.apk
+- APK：`release/HyperRadius-2.2-com.hyperradius.apk`
 
 ## 功能
 
@@ -15,6 +15,20 @@
 - iOS 风格亮度面板
 - 5G 开关等 SystemUI Hook
 - 模块设置页、日志页与配置 Provider
+
+## 截图
+
+| 设置页 | 大播放器（竖屏） |
+| --- | --- |
+| ![设置页](screenshots/01-settings.jpg) | ![大播放器竖屏](screenshots/02-big-player-portrait.jpg) |
+
+![大播放器横屏](screenshots/03-big-player-landscape.jpg)
+
+| iOS 亮度面板 | 5G 网络开关 |
+| --- | --- |
+| ![iOS 亮度面板](screenshots/04-ios-brightness.jpg) | ![5G 网络开关](screenshots/05-5g-network.jpg) |
+
+> 5G 页面截图中的手机号已做打码处理。
 
 ## 工程结构
 
